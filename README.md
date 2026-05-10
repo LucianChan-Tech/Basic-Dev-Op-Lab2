@@ -87,6 +87,6 @@ Emoji:
 [emoji-cheat-sheet.com](http://emoji-cheat-sheet.com/) 
 Markup : Code appears between colons :EMOJICODE: 
 :mask:
- Here is Lucian edit 📝 
- StudentID_20242178 
- Wish you have a good day 🫵
+Here is Lucian edit 📝 
+StudentID_20242178 
+Wish you have a good day 🫵
